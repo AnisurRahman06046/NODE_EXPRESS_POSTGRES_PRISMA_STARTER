@@ -5,7 +5,7 @@ const router = Router();
 
 const moduleRoutes = [
   {
-    path: '/order',
+    path: '/orders',
     route: orderRoutes,
   },
 ];
