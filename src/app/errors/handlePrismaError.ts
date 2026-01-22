@@ -6,7 +6,7 @@ import { IErrorResponse, IErrorSource } from '../interfaces/error.interface';
 export const handlePrismaClientKnownRequestError = (
   error: Prisma.PrismaClientKnownRequestError,
 ): IErrorResponse => {
-  let statusCode = httpStatus.BAD_REQUEST;
+  let statusCode: number = httpStatus.BAD_REQUEST;
   let message = 'Database Error';
   let errorSources: IErrorSource[] = [];
 
